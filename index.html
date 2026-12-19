@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مدیریت وضعیت بار</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+
+        <h2>مدیریت وضعیت بار</h2>
+
+        <p>شماره بار: 1</p>
+        <p>مبدا: تهران</p>
+        <p>مقصد: مشهد</p>
+
+        <select id="status">
+            <option value="pending">در انتظار حمل</option>
+            <option value="shipping">در حال حمل</option>
+            <option value="delivered">تحویل داده شده</option>
+        </select>
+
+        <button id="updateBtn">
+            بروزرسانی وضعیت بار
+        </button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

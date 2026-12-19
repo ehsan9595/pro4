@@ -1,0 +1,46 @@
+
+body {
+    font-family: Tahoma, sans-serif;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    width: 350px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+h2 {
+    color: #3947db;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3947db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#message {
+    text-align: center;
+}
